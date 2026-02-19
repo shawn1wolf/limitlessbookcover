@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "dependencyId": "f50664f1-18a1-4bba-b672-022f19305a00",
+  "moduleId": "ff29e086-d7d8-4892-8fdf-62f67369709a",
+  "alias": "landing-page-studio",
+  "target": {
+    "type": "version",
+    "level": "major",
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}

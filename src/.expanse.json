@@ -1,0 +1,340 @@
+{
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": 0.10398512044519737
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "3D",
+          "xrCameraType": "world",
+          "headset": "AR",
+          "phone": "AR"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        5,
+        7
+      ],
+      "rotation": [
+        -1.8412919444518387e-17,
+        0.9537169517857893,
+        -0.30070579621354565,
+        -5.839832572618051e-17
+      ],
+      "scale": [
+        0.9999998646558023,
+        0.9999999931513284,
+        0.9999998715044741
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": 1.1039851204451974
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": -1.1039851204451974
+    },
+    "c5acdb49-0254-4c14-bb56-8171538c98c3": {
+      "id": "c5acdb49-0254-4c14-bb56-8171538c98c3",
+      "position": [
+        0,
+        6.936252737699186e-18,
+        0.07984663108880163
+      ],
+      "rotation": [
+        -3.2739675721722516e-16,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.5483423366518518,
+        0.7499117473828738,
+        3.485792158330734
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#FFFFFF",
+        "depthWrite": true,
+        "depthTest": true,
+        "wireframe": false,
+        "forceTransparent": false,
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/20250922_2210_Energetic_Ocean_Sunrise_simple_compose_01k5t5bdc1et8rhhmsq3vk7tna.mp4"
+        }
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/20250922_2210_Energetic_Ocean_Sunrise_simple_compose_01k5t5bdc1et8rhhmsq3vk7tna.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 25,
+            "g": 174,
+            "b": 49,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Plane",
+      "parentId": "940fddae-742f-4760-ab2d-c8b0fdcc9017",
+      "order": 5.3441454283410454
+    },
+    "940fddae-742f-4760-ab2d-c8b0fdcc9017": {
+      "id": "940fddae-742f-4760-ab2d-c8b0fdcc9017",
+      "position": [
+        0,
+        -0.22180436883429963,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865474,
+        0,
+        0,
+        0.7071067811865477
+      ],
+      "scale": [
+        6.356833969002507,
+        5.511402330867878,
+        1.0781028811778313
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "Cover",
+      "imageTarget": {
+        "name": "Front"
+      },
+      "order": 4.467313898948792
+    },
+    "8357708e-62f5-4aa7-b062-4eaae32fcaf3": {
+      "id": "8357708e-62f5-4aa7-b062-4eaae32fcaf3",
+      "position": [
+        6.412329695981246,
+        -0.15532862752958976,
+        0
+      ],
+      "rotation": [
+        -0.7017037445915623,
+        0,
+        0,
+        0.7124688448109009
+      ],
+      "scale": [
+        5.47399164742771,
+        5.473991647427704,
+        5.473991647427704
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "Back",
+      "imageTarget": {
+        "name": "Back"
+      },
+      "order": 6.102260841582658
+    },
+    "b6290ace-b4fd-4d7a-856c-3ccf305065fd": {
+      "id": "b6290ace-b4fd-4d7a-856c-3ccf305065fd",
+      "position": [
+        -0.005261686938965671,
+        0.00005452939133845073,
+        0.0035814576942852817
+      ],
+      "rotation": [
+        -0.007612075365247776,
+        0,
+        0,
+        0.9999710277346208
+      ],
+      "scale": [
+        0.5560168758236087,
+        0.7550368394174214,
+        0.6865269096362994
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#FFFFFF",
+        "depthWrite": true,
+        "depthTest": true,
+        "wireframe": false,
+        "forceTransparent": false,
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/The_Limitless_Movement.mp4"
+        }
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/The_Limitless_Movement.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 25,
+            "g": 174,
+            "b": 49,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Plane (1)",
+      "parentId": "8357708e-62f5-4aa7-b062-4eaae32fcaf3",
+      "order": 6.731020628736276
+    },
+    "ad5c63fe-d217-42bd-9cbf-4e5a59c19e39": {
+      "id": "ad5c63fe-d217-42bd-9cbf-4e5a59c19e39",
+      "position": [
+        1.2237559827315982,
+        1.8288484975313164,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {
+        "8248e25a-69c0-4ffa-95f9-ee2791eb6f14": {
+          "id": "8248e25a-69c0-4ffa-95f9-ee2791eb6f14",
+          "name": "smartbook-ui",
+          "parameters": {}
+        }
+      },
+      "name": "smartbook-ui",
+      "order": 7.990137906434963
+    }
+  },
+  "spaces": {
+    "c1059ea7-71e9-45f5-8371-da8d23b0ce71": {
+      "id": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "name": "Default",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "reflections": {
+        "type": "url",
+        "url": "https://cdn.8thwall.com/web/assets/envmap/basic_env_map-m9hqpneh.jpg"
+      }
+    }
+  },
+  "entrySpaceId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+  "runtimeVersion": {
+    "type": "version",
+    "level": "major",
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  },
+  "historyVersion": "mgftj833"
+}
